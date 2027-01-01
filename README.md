@@ -1,11 +1,13 @@
 # Video2Live
 
-Converts Videos to Live Photos.
+Turns videos into Live Photos and live wallpapers, of any length. My very first app. Yay!
 
-Turn on dark mode and click the app name for an easter egg.
+![Video2Live: pick a video, choose your clip and save it as a Live Photo](docs/screenshots.png)
 
-Available free on the App Store @ https://apps.apple.com/gb/app/video2live/id1500239820
+[Free on the App Store](https://apps.apple.com/gb/app/video2live/id1500239820), with no subscription.
 
-![alt text](https://github.com/abayomi185/Video2Live/blob/master/LaunchscreenImage.png?raw=true)
+Turn on dark mode and tap the app name for an easter egg.
 
-My very first app. Yay!
+## Build
+
+It is a Swift app for iOS 12 and later. The pods are in the repo, so clone it, open `Video2Live.xcworkspace` in Xcode and run it. I last touched it in 2020, so a current Xcode may need some convincing.
